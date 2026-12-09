@@ -44,7 +44,7 @@ int main() {
     k = 0;
   }
   if (k > 0){
-    tiendien += 100*2927
+    tiendien += 100*2927;
     k = 0;
   }
   
