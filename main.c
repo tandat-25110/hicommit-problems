@@ -29,7 +29,7 @@ int main() {
   }
   if (k >= 100){
     tiendien += 100*2536;
-    k -= 50;
+    k -= 100;
    }
   else{
     tiendien += k*2536;
@@ -43,5 +43,10 @@ int main() {
     tiendien += k*2834;
     k = 0;
   }
+  if (k > 0){
+    tiendien += 100*2927
+    k = 0;
+  }
+  
   return 0;
 }
