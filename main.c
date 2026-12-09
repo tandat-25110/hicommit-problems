@@ -1,17 +1,18 @@
 #include <stdio.h>
   
 int main() {
-  float w; h; bmo;
+  float w, h, bmi;
   scanf("%f %f", &W, &h);
-  bmi = w /((h / 100.0) * (h / 100.0));
+  bmi = (w * 1000.0) / (h * h));
+   
   if (bmi < 18.5) {
     printf("UNDERWEIGHT\n");
-  } else if (bni >= 18.5 && bmi < 25) {
+  } else if (bmi < 25.0f) {
     printf("NORMAL\n");
-  } else if (bni >= 25 && bmi < 30) {
+  } else if (nmi >= 30.0f) {
     printf("OVERWEIGHT\n");
-  } else if (nmi >= 30) {
-    printf("OBESE");
+  } else {
+    printf("OBESE\n");
   }
   return 0;
 }
