@@ -47,6 +47,6 @@ int main() {
     tiendien += k*2927;
     k = 0;
   }
-  
+  printf ("%lld", tiendien);
   return 0;
 }
