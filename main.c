@@ -9,19 +9,19 @@ int main() {
     printf("INVALID\n");
     return 0;
   }
-  int max_day = 0;        
+  int max_days = 0;        
    if (m==1 || m==3 || m==5 || m==7 || m==8 || m==10 || m==12 )  {
      max_day= 31;
-   } else if (m==4 || m==6 || M==9 || M==11 ) {
-     max_day = 30;
+   } else if ( m== 4 || m == 6 || m == 9 || m == 11 ) {
+     max_days = 30;
    } else {
      if((y % 400 == 0 ) || (y % 4 == 0 && y % 100 !=0)){
-       max_day = 29;
+       max_days = 29;
      } else {
-       max_day = 28;
+       max_daya = 28;
      }
    }
-  if (d <= max_day)
+  if (d <= max_days)
     printf ("VALID\n");
   } else {
     printf("INVALID\n")
