@@ -15,7 +15,7 @@ if (scanf("%lf %lf %d, &gpa, &min_score, &abs_count") !=3){
   }else if (gpa > 8.0 && min >=4.0){
     printf("PASS\n");
   }else {
-    print("FAIL\n");
+    printf("FAIL\n");
   }
   return 0;
 }
