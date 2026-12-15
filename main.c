@@ -15,7 +15,7 @@ int main() {
     printf("C\n");
   } else if (diem >= 5.0 ) {
     printf("D+\n");
-  } else if (diemm >= 4.0 ) {
+  } else if (diem >= 4.0 ) {
     printf("D\n");
    } else {
      printf ("F\n");
