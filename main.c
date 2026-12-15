@@ -2,7 +2,7 @@
 
 int main() {
   double dtb; 
-  if (scanf("%lf", &dtb) != 1){
+  if (scanf("%lf", &dtb) != 1)
     if (dtb >= 9.0) {
       printf("A\n");
   } else if (dtb >=8.0) {
@@ -18,7 +18,7 @@ int main() {
   } else if (dtb >=4.0) {
     printf("D\n");
    } else {
-     printf ("F\n")
+     printf ("F\n");
     }
-      
        return 0;
+  }
