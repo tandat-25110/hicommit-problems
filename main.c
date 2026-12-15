@@ -3,9 +3,9 @@ int main() {
   int n, giaithua, i;
   giaithua=1;
   scanf("%d", &n)
-  for (i=1, i<=n, i++){
+  for (i=1; i<=n; i++){
     giaithua = giaithua*i;
   }
-  printf("%d", )
+  printf("%d",giaithua )
   return 0;
 }
