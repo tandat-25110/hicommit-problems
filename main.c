@@ -3,7 +3,7 @@
 int main() {
   double diem; 
   if (scanf("%lf", &diem) == 1) {
-    if (dtb >= 9.0) {
+    if (diem >= 9.0) {
       printf("A\n");
   } else if (diem >= 8.0 ) {
     printf("B+\n");
