@@ -6,6 +6,6 @@ int main() {
   for(i=1; i<=n; i+=1 ) {
     giaithua = giaithua*i;
   }
-  printf("%d", giaithua )
+  printf("%d", giaithua );
   return 0;
 }
