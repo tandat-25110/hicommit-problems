@@ -14,9 +14,9 @@ int main() {
     break;
   }
 if (isPrime) {
-   printf("NO");
-} else {
    printf("YES");
+} else {
+   printf("NO");
 }
   return 0;
 }
