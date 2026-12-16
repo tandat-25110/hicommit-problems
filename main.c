@@ -3,7 +3,7 @@
 int main() {
   long long n;
   scanf("%lld", &n);
-  int dem =0
+  int dem =0;
   if (n==0){
     dem = 1;
     }else{
@@ -12,6 +12,6 @@ int main() {
       n/=10;
     }
     }
-  printf("%d", dem)
+  printf("%d", dem);
   return 0;
 }
