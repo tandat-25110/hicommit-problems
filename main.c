@@ -13,7 +13,8 @@ int main() {
     am++;
   }else {
     khong++;
+     }
   }
-  }
+  printf("%d %d %d", duong, am, khong,)
   return 0;
 }
