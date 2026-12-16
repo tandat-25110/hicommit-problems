@@ -2,7 +2,7 @@
 
 int main() {
 int n, m, i, j,
-  scanf (%d %d , &n, &n );
+  scanf ("%d %d", &n, &n );
  for (i=0; i<n; j+=1 ){
    printf("*");
  }
